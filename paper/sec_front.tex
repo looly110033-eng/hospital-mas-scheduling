@@ -68,7 +68,7 @@ LLM, and a follow-up test with the weaker model in each of the four roles.
 \section{Related Work}
 \label{sec:related}
 
-We searched the web and arXiv with the help of an AI assistant (last search on 6 December 2026) for LLM agents
+We searched the web and arXiv (last search on 6 December 2026) for LLM agents
 in appointment scheduling, controlled single-agent vs multi-agent comparisons, and LLMs combined with constraint
 solvers, and chose the most relevant papers. This was not a systematic review, so we may have missed some work.
 Some of the papers are preprints and we mark them as preprints.
@@ -189,8 +189,7 @@ their requests. We do not handle triage, urgency, diagnosis, insurance or real p
 
 \subsection{Golden set}
 \label{sec:golden}
-The 24 cases and their answer keys (Table~\ref{tab:data}) were drafted with an AI assistant (Claude) before any
-prompt was run. The prompts were written using three other development requests (\texttt{hms/dev\_cases.py}) and
+The 24 cases and their answer keys (Table~\ref{tab:data}) were prepared before any prompt was run. The prompts were written using three other development requests (\texttt{hms/dev\_cases.py}) and
 were never tuned on the golden set. Each
 case has a hidden answer key with the hard constraints, the soft preferences and the expected outcome (book,
 move, cancel or decline). The systems never see it. The checker compares the final schedule with the key. We

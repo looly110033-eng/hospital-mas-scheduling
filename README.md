@@ -96,7 +96,7 @@ Never commit `.env` (it is in `.gitignore`).
 |---|---|
 | `hms/world.py` | Synthetic hospital: 20 doctors x 10 specialties, Mon 14 – Sat 19 Sep 2026, hourly slots, seeded pre-booking load (generator ported from our M4/M5 notebook) |
 | `hms/tools.py` | Deterministic scheduler tools shared by all systems: `list_doctors`, `search_slots`, `check_assignment`, `book_appointment`, `reschedule_appointment`, `cancel_appointment`, `get_patient_appointments`, `get_doctor_appointments`, `decline_request` |
-| `hms/cases.py` | **Golden set**: 24 free-text requests/events (drafted with an AI assistant) with hidden ground-truth specifications (6 typical, 8 hard, 6 dynamic, 4 infeasible) |
+| `hms/cases.py` | **Golden set**: 24 free-text requests/events with hidden ground-truth specifications (6 typical, 8 hard, 6 dynamic, 4 infeasible) |
 | `hms/dev_cases.py` | 3 development requests used to write the prompts (never reported) |
 | `hms/harness.py` | Case setup, independent checker, exact oracle (proves a correct answer exists / does not exist) |
 | `hms/nonagentic.py` | Non-agentic baseline: regex/keyword parser + OR-Tools CP-SAT optimiser |

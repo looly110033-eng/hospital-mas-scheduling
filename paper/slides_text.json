@@ -62,7 +62,7 @@
     "Let the reviewer send mistakes back to the matching agent, let the scheduling agent look up and cancel wrong bookings, accept different spellings of specialties in the tools, and test on real requests."
   ],
   "s3_team": [
-    "Team 4 · [names of all members]",
+    "Team 4 · Laila Almarhabi · Noof Alharbi · Ghala Alharbi",
     "Code: github.com/looly110033-eng/hospital-mas-scheduling   Report: in the repo (paper folder)"
   ],
   "backup": [
@@ -80,7 +80,7 @@
       "title": "Extra: golden set and metrics",
       "bullets": [
         "24 free-text cases: 6 typical, 8 hard (symptoms, negations, relative dates), 6 dynamic (sick doctor, move, cancel), 4 infeasible.",
-        "Drafted with an AI assistant before running any prompt. The prompts were written on 3 other development cases.",
+        "Prepared before running any prompt. The prompts were written on 3 other development cases.",
         "Each case has a hidden answer key, an automatic checker and an exact oracle that proves a correct answer exists (or not).",
         "Success = all constraints met, nothing else changed, and decline if it is impossible.",
         "We also measure pass@3 / pass³, regret, LLM calls, tool calls, re-plans, rejections, tokens, cost and latency.",

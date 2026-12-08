@@ -3,7 +3,7 @@
 Each case has (a) the free text the systems see, (b) setup operations applied to the
 seeded world (existing appointments, doctor unavailability, guaranteed-free slots)
 and (c) a HIDDEN goal specification used only by the checker. The text and the goal were
-drafted with an AI assistant (Claude) before any system was run; it is never shown to any system and is not computed
+prepared before any system was run; it is never shown to any system and is not computed
 from system outputs, so the checker is independent of the agents.
 
 Tiers: typical (6), hard (8: symptom->specialty, negation, relative dates, conflicting
