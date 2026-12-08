@@ -176,7 +176,8 @@ NOMATCH_EXTRA = ("There is no matching agent in this team: read the original req
 
 
 def run_multi(run: Run, request: str, llms: dict, variant="full"):
-    """llms: role -> LLM. variant: full | no_reviewer | no_matching."""
+    """llms: role -> LLM. variant: full | no_reviewer | no_matching | lookup
+    (lookup = full, but the scheduling agent can also read existing appointments)."""
     try:
         if variant == "no_matching":
             spec_txt = f"Original request (no structured specification available):\n{request}"
@@ -202,7 +203,7 @@ def run_multi(run: Run, request: str, llms: dict, variant="full"):
                              "check_assignment and move/cancel your own earlier bookings if they are wrong.")
             sched_tools = ["book_appointment", "reschedule_appointment", "cancel_appointment", "check_assignment",
                            "decline_request"]
-            if variant == "no_matching":
+            if variant in ("no_matching", "lookup"):
                 sched_tools += ["get_patient_appointments", "get_doctor_appointments"]
             run.agent(llms["scheduling"], "scheduling", SCHED_SYSTEM, sched_in, sched_tools, MAX_STEPS_AGENT)
             if variant == "no_reviewer":

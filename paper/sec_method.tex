@@ -42,7 +42,7 @@ turns the text into a JSON specification with the intent, patient, specialty, al
 allowed dates and times, preferences and the affected appointments.
 \item \emph{Time-Slot Agent} (tool: \texttt{search\_slots}): returns up to five candidate slots for each task.
 \item \emph{Scheduling Agent} (tools: book, reschedule, cancel, check, decline): chooses a slot and makes the
-booking.
+booking. It cannot look up existing appointments.
 \item \emph{Reviewer Agent} (read-only tools): compares what was done with the \emph{original} text and returns
 \texttt{approve} or \texttt{reject} with the problems and how to fix them.
 \end{itemize}
@@ -54,8 +54,7 @@ example the scheduling agent does not see the original request).
 token budget is used up. Each agent can use at most 8 model turns each time it is called.
 \textbf{Why this design.} The pipeline follows the order of the task: we need the specification before
 searching, and we need candidate slots before booking. This design was fixed in our proposal. We thought about
-a star design with a coordinator agent, but it adds one more model call for every hand-off. Many papers say
-that an independent reviewer is the main reason teams do better, so we test the reviewer with an ablation.
+a star design with a coordinator agent, but it adds one more model call for every hand-off. An independent reviewer is often given as a reason for using a team, so we test the reviewer with an ablation.
 
 \begin{figure*}[!t]
 \centering
@@ -171,11 +170,12 @@ typical and the dynamic groups of the golden set, ``dynamic event success'' and 
 success on the dynamic group, and ``preference satisfaction'' and ``date deviation'' are measured by the regret.
 
 \textbf{Implementation.} Model A is \texttt{gpt-4.1-mini-2025-04-14} and model B is
-\texttt{gpt-4o-mini-2024-07-18} (OpenAI API, runs done on 6 December 2026). We used temperature 0, passed the
+\texttt{gpt-4o-mini-2024-07-18} (OpenAI API, main runs done on 6 December 2026). We used temperature 0, passed the
 run seed as the API \texttt{seed}, and allowed 1{,}500 output tokens per call. We first tried the free Gemini
 API, but its daily limit (500 requests per model) ran out, so we stopped and switched to OpenAI. The Gemini
 runs are in the repository but we do not report them. We saved every model response, so running again from the
-saved responses gives exactly the same numbers (\texttt{HMS\_OFFLINE=1}). In total we have 24 cases $\times$ 3
-seeds $\times$ 8 conditions = 576 runs. The cost is calculated with OpenAI prices on the run date (A: \$0.40 /
+saved responses gives exactly the same numbers (\texttt{HMS\_OFFLINE=1}). The main study has 24 cases $\times$ 3 seeds $\times$ 8 conditions = 576 runs. After we analysed
+them, we added four follow-up conditions (288 runs, 8 December 2026) to answer two questions that the main
+study left open (Section~\ref{sec:followup}). They are post hoc and we report them separately. The cost is calculated with OpenAI prices on the run date (A: \$0.40 /
 \$1.60, B: \$0.15 / \$0.60 per million input / output tokens). We ran up to ten runs in parallel. All tables
 and figures are made by one command: \texttt{python analyze.py}.

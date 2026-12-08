@@ -48,11 +48,11 @@ JSON: {"verdict": "approve" | "reject", "problems": [...], "fix_instructions": "
 \section{Reproducibility checklist}
 \begin{itemize}
 \item Models and versions: \texttt{gpt-4.1-mini-2025-04-14} (A), \texttt{gpt-4o-mini-2024-07-18} (B);
-temperature 0; API seed = run seed; max 1{,}500 output tokens per call; run date 6 Dec 2026.
-\item Seeds 42, 7, 99; 24 golden cases; 8 conditions; 576 runs; none excluded.
+temperature 0; API seed = run seed; max 1{,}500 output tokens per call; run dates 6 Dec 2026 (main) and 8 Dec 2026 (follow-up).
+\item Seeds 42, 7, 99; 24 golden cases; 8 main conditions (576 runs) and 4 follow-up conditions (288 runs); none excluded.
 \item Budgets: 60{,}000 tokens per case; 16 turns (SA), 8 turns per agent invocation (MAS); $T_{\max}=2$.
 \item Statistics: per-case seed means; paired bootstrap (10{,}000 resamples, seed 0); exact McNemar on cases
 solved in $\ge$2 of 3 seeds; Wilcoxon signed-rank; Cliff's $\delta$; Holm within each comparison.
 \item Commands: \texttt{pip install -r requirements.txt}; \texttt{python -m pytest}; \texttt{python analyze.py};
-\texttt{HMS\_OFFLINE=1 python run\_experiments.py -{}-all -{}-force}.
+\texttt{HMS\_OFFLINE=1 python run\_experiments.py -{}-all -{}-followup -{}-force}.
 \end{itemize}

@@ -99,7 +99,7 @@ def add_backup(prs, title, bullets=None, rows=None):
             ph.text_frame.text = title
     top = Emu(1400000)
     if bullets:
-        h = Emu(4600000 if not rows else 1500000)
+        h = Emu(4600000 if not rows else 1000000 if len(rows) > 8 else 1500000)
         tb = sl.shapes.add_textbox(Emu(731520), top, Emu(10700000), h)
         tf = tb.text_frame
         tf.word_wrap = True
@@ -219,6 +219,8 @@ def main(tpl, out):
             rows = [["Condition", "Success", "pass\u00b3", "Tokens / case", "Latency (s)"]]
             for c, name in [("MAS-A", "Four agents (A)"), ("MAS-A-noReviewer", "  without reviewer"),
                             ("MAS-A-noMatching", "  without matching agent"), ("MAS-matchB", "  matching agent on B"),
+                            ("MAS-slotB", "  time-slot agent on B"), ("MAS-schedB", "  scheduling agent on B"),
+                            ("MAS-reviewB", "  reviewer on B"),
                             ("SA-B", "Single agent (B)"), ("MAS-B", "Four agents (B)")]:
                 rows.append([name, ms(c, "success", 3), f"{C[c]['pass^3']:.2f}", f"{C[c]['tokens']['mean']:,.0f}",
                              f"{C[c]['latency_s']['mean']:.1f}"])

@@ -47,7 +47,7 @@
     "Biggest challenge and its cause",
     "With gpt-4o-mini in all roles the team solved only 26.4% and one agent 75.0%. 63 of 72 team runs stopped at the review limit or the step limit. The reviewer can only send the work back to the time-slot agent, not to the matching agent that made the mistake.",
     "Our response",
-    "We tested it with ablations: without the reviewer the accuracy was the same and tokens were 32% less. A weak model only in the matching role lost 28 points. We did not change the system after the results, this is our next step."
+    "We tested it with ablations: without the reviewer the accuracy was the same and tokens were 32% less. A weak model only in the matching role lost 28 points, only in the reviewer role 21 points, and in the other two roles almost nothing. Fixing the hand-offs is our next step."
   ],
   "s3_l1": [
     "Main finding",
@@ -59,7 +59,7 @@
   ],
   "s3_l3": [
     "Next step",
-    "Let the reviewer send mistakes back to the matching agent and cancel wrong bookings, accept different spellings of specialties in the tools, and test on real requests."
+    "Let the reviewer send mistakes back to the matching agent, let the scheduling agent look up and cancel wrong bookings, accept different spellings of specialties in the tools, and test on real requests."
   ],
   "s3_team": [
     "Team 4 · [names of all members]",
@@ -80,11 +80,11 @@
       "title": "Extra: golden set and metrics",
       "bullets": [
         "24 free-text cases: 6 typical, 8 hard (symptoms, negations, relative dates), 6 dynamic (sick doctor, move, cancel), 4 infeasible.",
-        "Written before running any prompt. The prompts were written on 3 other development cases.",
+        "Drafted with an AI assistant before running any prompt. The prompts were written on 3 other development cases.",
         "Each case has a hidden answer key, an automatic checker and an exact oracle that proves a correct answer exists (or not).",
         "Success = all constraints met, nothing else changed, and decline if it is impossible.",
         "We also measure pass@3 / pass³, regret, LLM calls, tool calls, re-plans, rejections, tokens, cost and latency.",
-        "8 conditions x 24 cases x 3 seeds = 576 runs, about 2.3 US dollars in total."
+        "8 conditions x 24 cases x 3 seeds = 576 runs (about 2.3 US dollars) + 288 follow-up runs (about 1.7 US dollars)."
       ]
     },
     {
@@ -92,7 +92,7 @@
       "table": "ablation",
       "bullets": [
         "Removing the reviewer or the matching agent did not lower success, and saved tokens.",
-        "Model B only in the matching role lost 28 points. Model B in all roles: one agent 75.0% vs team 26.4%."
+        "Model B in one role only: matching -28 points, reviewer -21, time-slot -1, scheduling 0. Model B in all roles: one agent 75.0% vs team 26.4%."
       ]
     },
     {

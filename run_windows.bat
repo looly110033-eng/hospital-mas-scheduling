@@ -29,7 +29,7 @@ echo.
 echo  1 = Demo: one case in the three systems (no API key)
 echo  2 = Run the tests
 echo  3 = Make the result tables and figures again
-echo  4 = Replay all 576 runs from the saved responses (no API key)
+echo  4 = Replay all 864 runs from the saved responses (no API key)
 echo  5 = Exit
 set "CH=5"
 set /p "CH=Choose 1-5: "
@@ -46,7 +46,7 @@ set /p "CASE=Case (T01-T06, H01-H08, D01-D06, I01-I04) [H04]: "
 goto menu
 :replay
 set HMS_OFFLINE=1
-"%VPY%" run_experiments.py --all --force
+"%VPY%" run_experiments.py --all --followup --force
 set HMS_OFFLINE=
 goto menu
 :fail

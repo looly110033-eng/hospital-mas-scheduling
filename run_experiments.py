@@ -1,7 +1,8 @@
 """Run conditions x golden cases x seeds. Resumable: finished runs (saved logs) are skipped.
 
     python run_experiments.py --conditions NA SA-A MAS-A --workers 4
-    python run_experiments.py --all
+    python run_experiments.py --all         # the 8 main conditions (576 runs)
+    python run_experiments.py --followup    # the 4 follow-up conditions (288 runs)
 
 LLM responses are cached in runs/cache, so re-running replays them exactly
 (set HMS_OFFLINE=1 to guarantee no API call is made).
@@ -14,7 +15,7 @@ import time
 
 from hms.cases import CASES
 from hms.harness import CASE_BY_ID
-from hms.runner import CONDITIONS, LOG_DIR, SEEDS, run_case, save_log
+from hms.runner import CONDITIONS, FOLLOWUP, LOG_DIR, SEEDS, run_case, save_log
 
 STOP = {"flag": False}
 
@@ -38,12 +39,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--conditions", nargs="*", default=[])
     ap.add_argument("--all", action="store_true")
+    ap.add_argument("--followup", action="store_true")
     ap.add_argument("--cases", nargs="*", default=[c["id"] for c in CASES])
     ap.add_argument("--seeds", nargs="*", type=int, default=SEEDS)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
-    conds = list(CONDITIONS) if a.all else a.conditions
+    conds = (list(CONDITIONS) if a.all else a.conditions) + (list(FOLLOWUP) if a.followup else [])
     for cond in conds:
         t0 = time.time()
         jobs = [(cond, cid, s) for s in a.seeds for cid in a.cases]

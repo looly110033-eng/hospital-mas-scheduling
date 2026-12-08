@@ -24,9 +24,10 @@ systems or reinforcement learning \cite{ajmi2024realtime,cincar2025integrating,z
 rule-based scheduler from the earlier milestones (M4 and M5) is also in this group. The problem is that all
 of these methods expect a structured input, where the specialty, doctor, date and time are given as fields.
 Real requests are free text. Patients write symptoms instead of a specialty, use negations (``any day except
-Friday''), relative dates (``the day after tomorrow'') and several wishes at the same time. Changes like a sick
-doctor come as staff notices. So in this project we focus on turning the text into constraints and on the
-re-planning, not on the optimisation itself.
+Friday''), relative dates (``the day after tomorrow'') and several wishes at the same time. Sudden changes,
+for example when a doctor is sick, are sent as short written messages from the hospital staff. So this project
+focuses on two things: turning the text into clear constraints, and re-planning the appointments after a
+change. We do not try to improve the optimisation method itself.
 
 Large language model (LLM) agents can read this kind of text, call a scheduler as a tool and check their work
 \cite{yao2023react}. The task has several parts: understanding the request, searching for free slots, making
@@ -59,18 +60,18 @@ systems also share the model, token budget and number of review rounds.
 \item A golden set of 24 free-text cases in four groups, each with a hidden answer key, an automatic checker
 and an exact oracle.
 \item A comparison over three seeds with paired statistical tests, cost and latency, two ablations, a second
-LLM, and a test with the weaker model in one role only.
-\item An error analysis with seven error types counted for every condition.
+LLM, and a follow-up test with the weaker model in each of the four roles.
+\item An error analysis that gives every failed run one main cause.
 \end{itemize}
 
 % =====================================================================
 \section{Related Work}
 \label{sec:related}
 
-We searched Google Scholar, Semantic Scholar and arXiv (last search on 6 December 2026) using the queries
-``LLM agent appointment scheduling'', ``multi-agent hospital scheduling'', ``single-agent vs multi-agent LLM
-controlled comparison'' and ``LLM constraint programming scheduling''. We looked at the first 30 results of
-each query and chose the most relevant papers. Some of them are preprints and we mark them as preprints.
+We searched the web and arXiv with the help of an AI assistant (last search on 6 December 2026) for LLM agents
+in appointment scheduling, controlled single-agent vs multi-agent comparisons, and LLMs combined with constraint
+solvers, and chose the most relevant papers. This was not a systematic review, so we may have missed some work.
+Some of the papers are preprints and we mark them as preprints.
 Table~\ref{tab:rw} summarises them.
 
 \subsection{Multi-agent LLM systems}
@@ -188,13 +189,13 @@ their requests. We do not handle triage, urgency, diagnosis, insurance or real p
 
 \subsection{Golden set}
 \label{sec:golden}
-One team member wrote the 24 cases (Table~\ref{tab:data}) before running any prompt. We wrote the prompts
-using three other development requests (\texttt{hms/dev\_cases.py}) and never tuned on the golden set. Each
+The 24 cases and their answer keys (Table~\ref{tab:data}) were drafted with an AI assistant (Claude) before any
+prompt was run. The prompts were written using three other development requests (\texttt{hms/dev\_cases.py}) and
+were never tuned on the golden set. Each
 case has a hidden answer key with the hard constraints, the soft preferences and the expected outcome (book,
 move, cancel or decline). The systems never see it. The checker compares the final schedule with the key. We
 also wrote an exact oracle that tries all slots and checks that every feasible case has at least one correct
-answer and every infeasible case has none, in all three seeds (tests in \texttt{tests/}). So the ground truth
-does not depend on an LLM.
+answer and every infeasible case has none, in all three seeds (tests in \texttt{tests/}). So no LLM is used when a run is scored.
 
 \begin{table}[!t]
 \centering

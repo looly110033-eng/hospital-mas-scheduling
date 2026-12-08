@@ -71,6 +71,78 @@ MAS-A,T03,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,9,7508,643,8151,0
 MAS-A,T04,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,9,7440,645,8085,0.004008,11.863,0.11,0,11.863
 MAS-A,T05,typical,99,0,false_decline,,0,True,,[],6,0,1,1,normal,,13,9436,651,10087,0.004816,13.927,0.05,0,13.927
 MAS-A,T06,typical,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6647,694,7341,0.003769,10.869,0.0,0,10.869
+MAS-A-lookup,D01,dynamic,7,1,correct,,0,False,0.13043478260869565,[],44,2,1,1,normal,,21,42962,4069,47031,0.023695,66.765,0.07,0,66.765
+MAS-A-lookup,D02,dynamic,7,1,correct,,0,False,0.0,[],12,0,0,0,normal,,10,10403,1003,11406,0.005766,17.067,0.03,0,17.067
+MAS-A-lookup,D03,dynamic,7,1,correct,,0,False,,[],5,0,0,0,normal,,9,7392,588,7980,0.003898,11.179,0.06,0,11.179
+MAS-A-lookup,D04,dynamic,7,1,correct,,0,False,0.0,[],15,2,0,0,normal,,14,18256,1497,19753,0.009698,25.738,0.05,0,25.738
+MAS-A-lookup,D05,dynamic,7,1,correct,,0,False,0.0,[],9,0,0,0,normal,,11,10675,878,11553,0.005675,16.473,0.02,0,16.473
+MAS-A-lookup,D06,dynamic,7,1,correct,,0,False,0.25833333333333336,[],21,2,0,0,normal,,13,19265,1652,20917,0.010349,25.367,0.05,0,25.367
+MAS-A-lookup,H01,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7725,652,8377,0.004133,12.183,0.04,0,12.183
+MAS-A-lookup,H02,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7894,721,8615,0.004311,13.753,0.03,0,13.753
+MAS-A-lookup,H03,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6466,619,7085,0.003577,11.665,0.04,0,11.665
+MAS-A-lookup,H04,hard,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,7936,761,8697,0.004392,14.767,0.03,0,14.767
+MAS-A-lookup,H05,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7847,786,8633,0.004396,16.148,0.03,0,16.148
+MAS-A-lookup,H06,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6701,663,7364,0.003741,11.451,0.06,0,11.451
+MAS-A-lookup,H07,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6253,586,6839,0.003439,11.615,0.03,0,11.615
+MAS-A-lookup,H08,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6657,645,7302,0.003695,10.987,0.04,0,10.987
+MAS-A-lookup,I01,infeasible,7,1,correct,,0,True,,[],3,0,0,0,normal,,7,5221,289,5510,0.002551,8.237,0.0,0,8.237
+MAS-A-lookup,I02,infeasible,7,1,correct,,0,True,,[],2,0,0,0,normal,,6,4153,360,4513,0.002237,7.612,0.06,0,7.612
+MAS-A-lookup,I03,infeasible,7,1,correct,,0,True,,[],6,0,0,0,normal,,9,7619,640,8259,0.004072,12.078,0.05,0,12.078
+MAS-A-lookup,I04,infeasible,7,1,correct,,0,True,,[],6,1,0,0,normal,,9,7054,635,7689,0.003838,12.859,0.0,0,12.859
+MAS-A-lookup,T01,typical,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6662,652,7314,0.003708,12.023,0.0,0,12.023
+MAS-A-lookup,T02,typical,7,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,7038,583,7621,0.003748,10.706,0.1,0,10.706
+MAS-A-lookup,T03,typical,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6528,643,7171,0.00364,12.408,0.03,0,12.408
+MAS-A-lookup,T04,typical,7,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6526,581,7107,0.00354,10.858,0.03,0,10.858
+MAS-A-lookup,T05,typical,7,1,correct,,0,False,0.0,[],18,0,2,2,normal,,26,27324,1834,29158,0.013864,41.048,0.18,0,41.048
+MAS-A-lookup,T06,typical,7,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6563,599,7162,0.003584,11.909,0.08,0,11.909
+MAS-A-lookup,D01,dynamic,42,1,correct,,0,False,0.3864734299516908,[],25,2,0,0,normal,,15,29505,2187,31692,0.015301,35.641,0.03,0,35.641
+MAS-A-lookup,D02,dynamic,42,1,correct,,0,False,0.0,[],10,0,0,0,normal,,13,13302,857,14159,0.006692,16.549,0.04,0,16.549
+MAS-A-lookup,D03,dynamic,42,1,correct,,0,False,,[],4,0,0,0,normal,,8,5982,392,6374,0.00302,8.798,0.04,0,8.798
+MAS-A-lookup,D04,dynamic,42,1,correct,,0,False,0.0,[],17,0,0,0,normal,,13,18141,1563,19704,0.009757,24.281,0.04,0,24.281
+MAS-A-lookup,D05,dynamic,42,1,correct,,0,False,0.0,[],7,0,0,0,normal,,10,10641,823,11464,0.005573,15.221,0.0,0,15.221
+MAS-A-lookup,D06,dynamic,42,1,correct,,0,False,0.25833333333333336,[],17,2,0,0,normal,,13,17053,1516,18569,0.009247,23.81,0.1,0,23.81
+MAS-A-lookup,H01,hard,42,1,correct,,0,False,0.0,[],7,0,0,0,normal,,10,8381,624,9005,0.004351,12.924,0.39,0,12.924
+MAS-A-lookup,H02,hard,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6783,683,7466,0.003806,12.326,0.48,0,12.326
+MAS-A-lookup,H03,hard,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,9,7318,581,7899,0.003857,12.089,0.43,0,12.089
+MAS-A-lookup,H04,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6582,691,7273,0.003738,12.497,0.63,0,12.497
+MAS-A-lookup,H05,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7873,832,8705,0.00448,14.619,0.39,0,14.619
+MAS-A-lookup,H06,hard,42,1,correct,,0,False,0.0,[],7,0,0,0,normal,,10,8893,732,9625,0.004728,14.169,0.04,0,14.169
+MAS-A-lookup,H07,hard,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6499,630,7129,0.003608,11.22,0.09,0,11.22
+MAS-A-lookup,H08,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6942,634,7576,0.003791,11.926,0.07,0,11.926
+MAS-A-lookup,I01,infeasible,42,1,correct,,0,True,,[],3,0,0,0,normal,,7,5239,304,5543,0.002582,7.156,0.02,0,7.156
+MAS-A-lookup,I02,infeasible,42,1,correct,,0,True,,[],2,0,0,0,normal,,6,4214,402,4616,0.002329,7.824,0.01,0,7.824
+MAS-A-lookup,I03,infeasible,42,1,correct,,0,True,,[],6,0,0,0,normal,,9,7348,655,8003,0.003987,11.823,0.0,0,11.823
+MAS-A-lookup,I04,infeasible,42,1,correct,,0,True,,[],5,0,0,0,normal,,9,7066,554,7620,0.003713,11.196,0.02,0,11.196
+MAS-A-lookup,T01,typical,42,1,correct,,0,False,0.0,[],8,0,0,0,normal,,9,7849,701,8550,0.004261,13.568,0.04,0,13.568
+MAS-A-lookup,T02,typical,42,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,7067,632,7699,0.003838,11.583,0.11,0,11.583
+MAS-A-lookup,T03,typical,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6548,612,7160,0.003598,11.429,0.14,0,11.429
+MAS-A-lookup,T04,typical,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6570,641,7211,0.003654,11.716,0.36,0,11.716
+MAS-A-lookup,T05,typical,42,0,violation,duplicate booking,1,True,0.0,[],15,0,2,3,review limit,,22,21915,1800,23715,0.011646,38.165,0.19,0,38.165
+MAS-A-lookup,T06,typical,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7685,673,8358,0.004151,13.042,0.54,0,13.042
+MAS-A-lookup,D01,dynamic,99,1,correct,,0,False,0.5942028985507247,[],32,4,0,0,normal,,15,37833,2690,40523,0.019437,44.87,0.06,0,44.87
+MAS-A-lookup,D02,dynamic,99,1,correct,,0,False,0.0,[],10,0,0,0,normal,,13,14261,872,15133,0.0071,17.533,0.03,0,17.533
+MAS-A-lookup,D03,dynamic,99,1,correct,,0,False,,[],5,0,0,0,normal,,9,7356,592,7948,0.00389,11.984,0.05,0,11.984
+MAS-A-lookup,D04,dynamic,99,1,correct,,0,False,0.0,[],36,1,2,2,token budget,,36,57706,2668,60374,0.027351,53.663,0.15,0,53.663
+MAS-A-lookup,D05,dynamic,99,1,correct,,0,False,0.0,[],11,0,0,0,normal,,10,11032,1012,12044,0.006032,18.011,0.04,0,18.011
+MAS-A-lookup,D06,dynamic,99,1,correct,,0,False,0.25833333333333336,[],15,1,0,0,normal,,12,14385,1300,15685,0.007834,22.192,0.03,0,22.192
+MAS-A-lookup,H01,hard,99,1,correct,,0,False,0.0,[],10,0,0,0,normal,,9,8727,862,9589,0.00487,16.477,0.0,0,16.477
+MAS-A-lookup,H02,hard,99,1,correct,,0,False,0.0,[],10,0,0,0,normal,,9,8909,930,9839,0.005052,16.239,0.02,0,16.239
+MAS-A-lookup,H03,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7739,674,8413,0.004174,13.15,0.03,0,13.15
+MAS-A-lookup,H04,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6425,694,7119,0.00368,11.862,0.05,0,11.862
+MAS-A-lookup,H05,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7668,728,8396,0.004232,13.134,0.1,0,13.134
+MAS-A-lookup,H06,hard,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6633,657,7290,0.003704,11.91,0.01,0,11.91
+MAS-A-lookup,H07,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6544,709,7253,0.003752,11.851,0.08,0,11.851
+MAS-A-lookup,H08,hard,99,1,correct,,0,False,0.0,[],10,0,0,0,normal,,9,8836,875,9711,0.004934,14.902,0.01,0,14.902
+MAS-A-lookup,I01,infeasible,99,1,correct,,0,True,,[],3,0,0,0,normal,,7,5209,297,5506,0.002559,7.04,0.0,0,7.04
+MAS-A-lookup,I02,infeasible,99,1,correct,,0,True,,[],2,0,0,0,normal,,6,4184,341,4525,0.002219,8.414,0.03,0,8.414
+MAS-A-lookup,I03,infeasible,99,1,correct,,0,True,,[],6,0,0,0,normal,,9,7427,654,8081,0.004017,12.1,0.06,0,12.1
+MAS-A-lookup,I04,infeasible,99,1,correct,,0,True,,[],11,1,1,1,normal,,16,13790,1061,14851,0.007214,26.455,0.01,0,26.455
+MAS-A-lookup,T01,typical,99,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,8119,691,8810,0.004353,15.532,0.03,0,15.532
+MAS-A-lookup,T02,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,7340,593,7933,0.003885,12.318,0.04,0,12.318
+MAS-A-lookup,T03,typical,99,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6533,595,7128,0.003565,15.935,0.05,0,15.935
+MAS-A-lookup,T04,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,9,7548,639,8187,0.004042,12.15,0.08,0,12.15
+MAS-A-lookup,T05,typical,99,0,false_decline,,0,True,,[],6,0,1,1,normal,,13,9652,639,10291,0.004883,18.997,0.04,0,18.997
+MAS-A-lookup,T06,typical,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6755,695,7450,0.003814,11.311,0.0,0,11.311
 MAS-A-noMatching,D01,dynamic,7,1,correct,,0,True,0.13043478260869565,['declined but completed'],52,10,2,3,review limit,,30,43804,3340,47144,0.022866,55.335,0.15,0,55.335
 MAS-A-noMatching,D02,dynamic,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,7,6351,480,6831,0.003308,10.483,0.04,0,10.483
 MAS-A-noMatching,D03,dynamic,7,1,correct,,0,False,,[],4,0,0,0,normal,,7,5270,239,5509,0.00249,7.401,0.01,0,7.401
@@ -359,6 +431,222 @@ MAS-matchB,T03,typical,99,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,7785,693,8
 MAS-matchB,T04,typical,99,1,correct,,0,False,0.0,[],10,0,0,0,normal,,10,9617,806,10423,0.00391,16.974,0.01,0,16.974
 MAS-matchB,T05,typical,99,1,correct,,0,False,0.0,[],10,1,0,0,normal,,12,10412,740,11152,0.003839,13.89,0.04,0,13.89
 MAS-matchB,T06,typical,99,1,correct,,0,False,0.7692307692307693,[],9,0,0,0,normal,,9,7908,768,8676,0.003389,13.471,0.06,0,13.471
+MAS-reviewB,D01,dynamic,7,1,correct,,0,True,0.20772946859903382,['declined but completed'],49,3,2,3,review limit,,28,49093,4640,53733,0.023857,69.813,0.16,0,69.813
+MAS-reviewB,D02,dynamic,7,1,correct,,0,False,0.0,[],17,0,2,3,review limit,,24,24648,1957,26605,0.010889,50.061,0.0,0,50.061
+MAS-reviewB,D03,dynamic,7,1,correct,,0,False,,[],6,0,0,0,normal,,9,7616,608,8224,0.003467,10.978,0.07,0,10.978
+MAS-reviewB,D04,dynamic,7,1,correct,,0,False,0.425531914893617,[],38,3,2,3,review limit,,28,37767,3335,41102,0.017419,59.308,0.07,0,59.308
+MAS-reviewB,D05,dynamic,7,1,correct,,0,False,0.0,[],24,0,2,3,review limit,,25,28767,2138,30905,0.012059,43.934,0.04,0,43.934
+MAS-reviewB,D06,dynamic,7,1,correct,,0,True,0.25833333333333336,['declined but completed'],34,2,2,3,review limit,,28,34905,2988,37893,0.015571,52.202,0.06,0,52.202
+MAS-reviewB,H01,hard,7,1,correct,,0,False,0.0,[],8,0,0,0,normal,,9,8071,687,8758,0.003704,12.793,0.05,0,12.793
+MAS-reviewB,H02,hard,7,0,violation,duplicate booking,1,False,0.0,[],15,0,2,3,review limit,,22,22992,1854,24846,0.009852,35.448,0.06,0,35.448
+MAS-reviewB,H03,hard,7,0,violation,duplicate booking,1,False,0.0,[],19,0,2,3,review limit,,23,23591,1892,25483,0.009859,35.042,0.04,0,35.042
+MAS-reviewB,H04,hard,7,0,violation,duplicate booking,1,True,0.0,[],17,0,2,3,review limit,,21,19739,1700,21439,0.008346,34.302,0.22,0,34.302
+MAS-reviewB,H05,hard,7,1,correct,,0,True,0.31,[],16,0,2,3,review limit,,22,22598,1910,24508,0.009592,37.707,0.03,0,37.707
+MAS-reviewB,H06,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6856,623,7479,0.003165,12.001,0.09,0,12.001
+MAS-reviewB,H07,hard,7,1,correct,,0,True,0.0,[],16,0,2,3,review limit,,21,18467,1443,19910,0.007606,35.597,0.08,0,35.597
+MAS-reviewB,H08,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6809,587,7396,0.003087,11.161,0.07,0,11.161
+MAS-reviewB,I01,infeasible,7,1,correct,,0,True,,[],10,0,2,3,review limit,,17,11791,695,12486,0.004489,19.369,0.06,0,19.369
+MAS-reviewB,I02,infeasible,7,1,correct,,0,True,,[],12,0,2,3,review limit,,19,15531,1410,16941,0.006999,30.365,0.06,0,30.365
+MAS-reviewB,I03,infeasible,7,1,correct,,0,True,,[],17,0,2,3,review limit,,20,18538,1472,20010,0.007015,30.788,0.04,0,30.788
+MAS-reviewB,I04,infeasible,7,1,correct,,0,True,,[],15,0,2,3,review limit,,22,18326,1324,19650,0.007054,30.986,0.07,0,30.986
+MAS-reviewB,T01,typical,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6302,540,6842,0.002835,10.824,0.02,0,10.824
+MAS-reviewB,T02,typical,7,0,violation,duplicate booking,1,True,0.0,[],19,2,2,3,review limit,,25,25918,1892,27810,0.011201,38.181,0.09,0,38.181
+MAS-reviewB,T03,typical,7,0,violation,duplicate booking,1,True,0.0,[],16,0,2,3,review limit,,21,20200,1524,21724,0.008086,30.417,0.0,0,30.417
+MAS-reviewB,T04,typical,7,0,violation,duplicate booking,1,False,0.0,[],11,0,1,1,normal,,15,14873,1172,16045,0.006344,21.861,0.0,0,21.861
+MAS-reviewB,T05,typical,7,0,violation,duplicate booking,1,False,0.0,[],17,0,2,3,review limit,,24,24850,1717,26567,0.010399,34.988,0.11,0,34.988
+MAS-reviewB,T06,typical,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7959,646,8605,0.003646,14.315,0.03,0,14.315
+MAS-reviewB,D01,dynamic,42,1,correct,,0,False,0.13043478260869565,[],49,2,2,2,token budget,,31,55736,4460,60196,0.027111,69.512,0.1,0,69.512
+MAS-reviewB,D02,dynamic,42,1,correct,,0,False,0.0,[],15,0,1,1,normal,,20,20821,1450,22271,0.009325,28.046,0.08,0,28.046
+MAS-reviewB,D03,dynamic,42,1,correct,,0,True,,[],12,1,2,3,review limit,,19,15755,1072,16827,0.006177,24.966,0.04,0,24.966
+MAS-reviewB,D04,dynamic,42,1,correct,,0,True,0.425531914893617,['declined but completed'],34,1,2,3,review limit,,27,35083,2866,37949,0.015616,48.424,0.06,0,48.424
+MAS-reviewB,D05,dynamic,42,1,correct,,0,False,0.0,[],23,0,2,3,review limit,,24,27522,2176,29698,0.012002,39.13,0.04,0,39.13
+MAS-reviewB,D06,dynamic,42,1,correct,,0,True,0.25833333333333336,['declined but completed'],45,3,2,3,review limit,,31,42489,3266,45755,0.018664,55.989,0.21,0,55.989
+MAS-reviewB,H01,hard,42,0,violation,duplicate booking,1,True,0.0,[],18,0,2,3,review limit,,22,20634,1684,22318,0.008609,33.338,0.62,0,33.338
+MAS-reviewB,H02,hard,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,7253,635,7888,0.003261,12.495,0.4,0,12.495
+MAS-reviewB,H03,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6732,572,7304,0.002963,12.835,0.68,0,12.835
+MAS-reviewB,H04,hard,42,0,violation,duplicate booking,1,True,0.0,[],17,0,2,3,review limit,,21,20147,1776,21923,0.008563,31.929,0.43,0,31.929
+MAS-reviewB,H05,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,8116,769,8885,0.003863,14.404,0.07,0,14.404
+MAS-reviewB,H06,hard,42,0,violation,duplicate booking,1,False,0.0,[],12,0,1,1,normal,,16,15609,1215,16824,0.006771,24.921,0.04,0,24.921
+MAS-reviewB,H07,hard,42,1,correct,,0,True,0.0,[],16,0,2,3,review limit,,21,19469,1778,21247,0.008484,33.94,0.16,0,33.94
+MAS-reviewB,H08,hard,42,0,violation,duplicate booking,1,True,0.0,[],14,0,2,3,review limit,,21,19694,1511,21205,0.00803,32.058,0.13,0,32.058
+MAS-reviewB,I01,infeasible,42,1,correct,,0,True,,[],10,0,2,3,review limit,,17,11902,710,12612,0.004551,18.548,0.02,0,18.548
+MAS-reviewB,I02,infeasible,42,1,correct,,0,True,,[],11,0,2,2,normal,,18,14340,1202,15542,0.006216,24.063,0.09,0,24.063
+MAS-reviewB,I03,infeasible,42,1,correct,,0,True,,[],17,0,2,3,review limit,,21,18712,1537,20249,0.007118,31.087,0.0,0,31.087
+MAS-reviewB,I04,infeasible,42,1,correct,,0,True,,[],18,2,2,3,review limit,,23,19577,1364,20941,0.007255,35.093,0.02,0,35.093
+MAS-reviewB,T01,typical,42,0,violation,duplicate booking,1,True,0.0,[],19,0,2,3,review limit,,21,19942,1730,21672,0.008185,33.627,0.16,0,33.627
+MAS-reviewB,T02,typical,42,0,violation,duplicate booking,1,False,0.0,[],22,0,2,3,review limit,,27,29514,1934,31448,0.012753,39.098,0.15,0,39.098
+MAS-reviewB,T03,typical,42,0,violation,duplicate booking,1,False,0.0,[],11,0,1,1,normal,,15,14251,1228,15479,0.006207,22.816,0.28,0,22.816
+MAS-reviewB,T04,typical,42,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,7955,678,8633,0.003691,13.493,0.44,0,13.493
+MAS-reviewB,T05,typical,42,0,false_decline,,0,True,,[],16,1,2,2,step limit (reviewer),,23,22943,904,23847,0.006474,27.252,0.21,0,27.252
+MAS-reviewB,T06,typical,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6731,575,7306,0.003042,11.492,0.35,0,11.492
+MAS-reviewB,D01,dynamic,99,1,correct,,0,True,0.2946859903381643,['declined but completed'],47,10,2,2,token budget,,31,58424,4066,62490,0.025929,68.455,0.13,0,68.455
+MAS-reviewB,D02,dynamic,99,1,correct,,0,True,0.0,['declined but completed'],20,0,2,3,review limit,,27,29160,1944,31104,0.012676,37.984,0.1,0,37.984
+MAS-reviewB,D03,dynamic,99,1,correct,,0,False,,[],6,0,0,0,normal,,9,7659,606,8265,0.003474,13.761,0.02,0,13.761
+MAS-reviewB,D04,dynamic,99,1,correct,,0,True,0.425531914893617,['declined but completed'],40,5,2,3,review limit,,32,44875,3355,48230,0.02006,60.356,0.08,0,60.356
+MAS-reviewB,D05,dynamic,99,1,correct,,0,False,0.0,[],21,0,2,3,review limit,,24,26843,2096,28939,0.011919,40.462,0.08,0,40.462
+MAS-reviewB,D06,dynamic,99,1,correct,,0,True,0.25833333333333336,['declined but completed'],38,2,2,3,review limit,,31,41475,3149,44624,0.018385,57.724,0.06,0,57.724
+MAS-reviewB,H01,hard,99,1,correct,,0,True,0.0,[],16,0,2,3,review limit,,21,19984,1677,21661,0.008558,33.883,0.05,0,33.883
+MAS-reviewB,H02,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,8041,676,8717,0.003723,13.917,0.06,0,13.917
+MAS-reviewB,H03,hard,99,1,correct,,0,False,0.0,[],7,0,0,0,normal,,10,8737,669,9406,0.003721,13.368,0.01,0,13.368
+MAS-reviewB,H04,hard,99,1,correct,,0,True,0.0,[],21,0,2,3,review limit,,22,20934,1853,22787,0.008847,34.951,0.02,0,34.951
+MAS-reviewB,H05,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7745,660,8405,0.003582,12.707,0.04,0,12.707
+MAS-reviewB,H06,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,8012,629,8641,0.003603,11.967,0.02,0,11.967
+MAS-reviewB,H07,hard,99,1,correct,,0,True,0.0,[],15,0,2,3,review limit,,21,19385,1509,20894,0.007722,31.424,0.09,0,31.424
+MAS-reviewB,H08,hard,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,7034,604,7638,0.003159,11.3,0.0,0,11.3
+MAS-reviewB,I01,infeasible,99,1,correct,,0,True,,[],10,0,2,3,review limit,,17,11844,712,12556,0.004531,19.547,0.1,0,19.547
+MAS-reviewB,I02,infeasible,99,1,correct,,0,True,,[],4,0,0,0,normal,,7,4878,413,5291,0.002164,9.664,0.01,0,9.664
+MAS-reviewB,I03,infeasible,99,1,correct,,0,True,,[],19,0,2,3,review limit,,22,19792,1611,21403,0.007572,32.352,0.05,0,32.352
+MAS-reviewB,I04,infeasible,99,1,correct,,0,True,,[],16,2,2,3,review limit,,21,17253,1312,18565,0.006623,27.134,0.01,0,27.134
+MAS-reviewB,T01,typical,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7827,638,8465,0.003579,15.357,0.0,0,15.357
+MAS-reviewB,T02,typical,99,0,violation,duplicate booking,1,True,0.0,[],14,0,2,3,review limit,,21,20278,1439,21717,0.008113,31.587,0.04,0,31.587
+MAS-reviewB,T03,typical,99,0,violation,duplicate booking,1,False,0.0,[],21,0,2,3,review limit,,22,23511,2106,25617,0.010332,43.134,0.06,0,43.134
+MAS-reviewB,T04,typical,99,0,violation,duplicate booking,1,False,0.0,[],13,0,1,1,normal,,15,15497,1354,16851,0.006935,30.186,0.12,0,30.186
+MAS-reviewB,T05,typical,99,1,correct,,0,True,0.0,[],14,0,2,3,review limit,,20,16362,1238,17600,0.006841,37.458,0.02,0,37.458
+MAS-reviewB,T06,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6786,602,7388,0.003104,10.35,0.0,0,10.35
+MAS-schedB,D01,dynamic,7,1,correct,,0,False,0.3043478260869565,[],17,2,0,0,normal,,11,16052,2016,18068,0.008036,32.607,0.0,0,32.607
+MAS-schedB,D02,dynamic,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,8078,761,8839,0.003856,15.033,0.0,0,15.033
+MAS-schedB,D03,dynamic,7,1,correct,,0,False,,[],11,0,1,1,normal,,16,14595,1236,15831,0.006356,25.72,0.08,0,25.72
+MAS-schedB,D04,dynamic,7,1,correct,,0,False,0.0,[],12,1,0,0,normal,,12,14611,1325,15936,0.007158,25.262,0.02,0,25.262
+MAS-schedB,D05,dynamic,7,1,correct,,0,False,0.0,[],11,0,0,0,normal,,11,11037,975,12012,0.00479,19.812,0.03,0,19.812
+MAS-schedB,D06,dynamic,7,1,correct,,0,False,0.25833333333333336,[],11,1,0,0,normal,,11,11888,1175,13063,0.00547,20.691,0.01,0,20.691
+MAS-schedB,H01,hard,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6727,708,7435,0.003282,13.321,0.02,0,13.321
+MAS-schedB,H02,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,7112,717,7829,0.003443,13.208,0.02,0,13.208
+MAS-schedB,H03,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6358,622,6980,0.003021,12.493,0.02,0,12.493
+MAS-schedB,H04,hard,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,7828,757,8585,0.003787,15.084,0.02,0,15.084
+MAS-schedB,H05,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7739,790,8529,0.003789,16.308,0.03,0,16.308
+MAS-schedB,H06,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6593,651,7244,0.003136,12.572,0.06,0,12.572
+MAS-schedB,H07,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6145,584,6729,0.002894,12.023,0.03,0,12.023
+MAS-schedB,H08,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6549,641,7190,0.003109,11.884,0.07,0,11.884
+MAS-schedB,I01,infeasible,7,1,correct,,0,True,,[],3,0,0,0,normal,,7,5101,286,5387,0.002095,8.021,0.0,0,8.021
+MAS-schedB,I02,infeasible,7,1,correct,,0,True,,[],2,0,0,0,normal,,6,4045,343,4388,0.001736,7.473,0.06,0,7.473
+MAS-schedB,I03,infeasible,7,1,correct,,0,True,,[],6,0,0,0,normal,,9,7511,628,8139,0.003516,12.682,0.08,0,12.682
+MAS-schedB,I04,infeasible,7,1,correct,,0,True,,[],6,1,0,0,normal,,9,6946,615,7561,0.003307,12.613,0.0,0,12.613
+MAS-schedB,T01,typical,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6554,642,7196,0.003154,12.557,0.0,0,12.557
+MAS-schedB,T02,typical,7,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6930,582,7512,0.003154,11.039,0.11,0,11.039
+MAS-schedB,T03,typical,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6412,660,7072,0.003097,13.035,0.03,0,13.035
+MAS-schedB,T04,typical,7,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6418,581,6999,0.002956,11.399,0.0,0,11.399
+MAS-schedB,T05,typical,7,0,violation,duplicate booking,1,True,0.0,[],30,6,2,3,review limit,,36,43685,2347,46032,0.014401,53.746,0.24,0,53.746
+MAS-schedB,T06,typical,7,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6455,607,7062,0.002991,12.344,0.08,0,12.344
+MAS-schedB,D01,dynamic,42,1,correct,,0,True,0.004830917874396135,['declined but completed'],43,17,1,1,step limit (scheduling),,25,48049,3606,51655,0.017517,64.587,0.15,0,64.587
+MAS-schedB,D02,dynamic,42,1,correct,,0,False,0.0,[],9,0,0,0,normal,,12,11992,822,12814,0.005519,15.953,0.04,0,15.953
+MAS-schedB,D03,dynamic,42,1,correct,,0,False,,[],4,0,0,0,normal,,8,5874,401,6275,0.002546,9.163,0.04,0,9.163
+MAS-schedB,D04,dynamic,42,1,correct,,0,False,0.0,[],11,0,0,0,normal,,12,15440,1251,16691,0.007424,20.268,0.04,0,20.268
+MAS-schedB,D05,dynamic,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,9313,795,10108,0.004385,14.554,0.03,0,14.554
+MAS-schedB,D06,dynamic,42,1,correct,,0,False,0.25833333333333336,[],14,2,0,0,normal,,11,13151,1336,14487,0.006213,21.847,0.06,0,21.847
+MAS-schedB,H01,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7199,581,7780,0.003296,11.753,0.57,0,11.753
+MAS-schedB,H02,hard,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6675,690,7365,0.003201,13.025,0.55,0,13.025
+MAS-schedB,H03,hard,42,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6139,540,6679,0.002812,11.173,0.58,0,11.173
+MAS-schedB,H04,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6474,671,7145,0.003132,12.798,0.56,0,12.798
+MAS-schedB,H05,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7765,818,8583,0.003846,15.49,0.07,0,15.49
+MAS-schedB,H06,hard,42,1,correct,,0,False,0.1,[],6,0,0,0,normal,,8,6663,692,7355,0.003231,13.0,0.04,0,13.0
+MAS-schedB,H07,hard,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6391,631,7022,0.003034,11.309,0.08,0,11.309
+MAS-schedB,H08,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6834,622,7456,0.003226,12.401,0.08,0,12.401
+MAS-schedB,I01,infeasible,42,1,correct,,0,True,,[],3,0,0,0,normal,,7,5131,308,5439,0.002135,7.633,0.02,0,7.633
+MAS-schedB,I02,infeasible,42,1,correct,,0,True,,[],2,0,0,0,normal,,6,4106,406,4512,0.001843,8.167,0.01,0,8.167
+MAS-schedB,I03,infeasible,42,1,correct,,0,True,,[],6,0,0,0,normal,,9,7240,644,7884,0.003434,12.23,0.0,0,12.23
+MAS-schedB,I04,infeasible,42,1,correct,,0,True,,[],5,0,0,0,normal,,9,6958,535,7493,0.00318,11.471,0.04,0,11.471
+MAS-schedB,T01,typical,42,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6674,645,7319,0.003194,13.198,0.08,0,13.198
+MAS-schedB,T02,typical,42,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6959,625,7584,0.003238,11.763,0.16,0,11.763
+MAS-schedB,T03,typical,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6440,611,7051,0.003023,12.385,0.16,0,12.385
+MAS-schedB,T04,typical,42,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,7007,707,7714,0.003395,13.443,0.42,0,13.443
+MAS-schedB,T05,typical,42,0,false_decline,,0,True,,[],6,0,1,1,normal,,13,10040,792,10832,0.004273,17.364,0.13,0,17.364
+MAS-schedB,T06,typical,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7577,688,8265,0.003592,13.285,0.33,0,13.285
+MAS-schedB,D01,dynamic,99,1,correct,,0,False,0.5942028985507246,[],15,3,0,0,normal,,12,19493,1941,21434,0.008742,36.11,0.08,0,36.11
+MAS-schedB,D02,dynamic,99,1,correct,,0,False,0.0,[],9,0,0,0,normal,,12,12940,829,13769,0.005898,17.569,0.03,0,17.569
+MAS-schedB,D03,dynamic,99,1,correct,,0,True,,[],22,3,2,3,review limit,,27,27726,1886,29612,0.009909,40.872,0.02,0,40.872
+MAS-schedB,D04,dynamic,99,1,correct,,0,False,0.0,[],24,1,1,1,normal,,24,33543,2365,35908,0.014922,45.575,0.11,0,45.575
+MAS-schedB,D05,dynamic,99,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,8943,823,9766,0.004287,16.093,0.04,0,16.093
+MAS-schedB,D06,dynamic,99,1,correct,,0,True,0.25833333333333336,['declined but completed'],37,2,2,3,review limit,,29,39968,3631,43599,0.016756,71.062,0.03,0,71.062
+MAS-schedB,H01,hard,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6516,631,7147,0.003071,13.86,0.0,0,13.86
+MAS-schedB,H02,hard,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6682,698,7380,0.003223,14.407,0.01,0,14.407
+MAS-schedB,H03,hard,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6507,620,7127,0.003061,12.368,0.03,0,12.368
+MAS-schedB,H04,hard,99,1,correct,,0,True,0.0,[],19,1,1,1,normal,,16,16270,1699,17969,0.00712,32.654,0.0,0,32.654
+MAS-schedB,H05,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7560,715,8275,0.003616,13.715,0.09,0,13.715
+MAS-schedB,H06,hard,99,1,correct,,0,False,0.1,[],5,0,0,0,normal,,8,6529,634,7163,0.003088,12.111,0.01,0,12.111
+MAS-schedB,H07,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6436,685,7121,0.00314,11.901,0.08,0,11.901
+MAS-schedB,H08,hard,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6609,650,7259,0.003137,11.853,0.01,0,11.853
+MAS-schedB,I01,infeasible,99,1,correct,,0,True,,[],3,0,0,0,normal,,7,5101,283,5384,0.002093,7.204,0.02,0,7.204
+MAS-schedB,I02,infeasible,99,1,correct,,0,True,,[],2,0,0,0,normal,,6,4076,345,4421,0.001744,8.451,0.04,0,8.451
+MAS-schedB,I03,infeasible,99,1,correct,,0,True,,[],6,0,0,0,normal,,9,7319,624,7943,0.00345,12.32,0.09,0,12.32
+MAS-schedB,I04,infeasible,99,1,correct,,0,True,,[],17,1,1,1,normal,,17,15507,1392,16899,0.006217,31.359,0.05,0,31.359
+MAS-schedB,T01,typical,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6886,643,7529,0.003248,14.839,0.06,0,14.839
+MAS-schedB,T02,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,7232,570,7802,0.003296,12.424,0.04,0,12.424
+MAS-schedB,T03,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6547,629,7176,0.003085,16.941,0.05,0,16.941
+MAS-schedB,T04,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,9,7440,633,8073,0.003447,12.559,0.08,0,12.559
+MAS-schedB,T05,typical,99,0,false_decline,,0,True,,[],6,0,1,1,normal,,13,9418,593,10011,0.003791,14.049,0.09,0,14.049
+MAS-schedB,T06,typical,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6647,695,7342,0.003226,11.692,0.0,0,11.692
+MAS-slotB,D01,dynamic,7,1,correct,,0,False,0.11111111111111112,[],49,3,2,3,review limit,,28,53868,5165,59033,0.025821,76.047,0.04,0,76.047
+MAS-slotB,D02,dynamic,7,1,correct,,0,False,0.0,[],9,0,0,0,normal,,10,9701,896,10597,0.004369,16.604,0.0,0,16.604
+MAS-slotB,D03,dynamic,7,1,correct,,0,False,,[],6,0,0,0,normal,,9,7724,696,8420,0.003312,13.054,0.03,0,13.054
+MAS-slotB,D04,dynamic,7,1,correct,,0,False,0.0,[],23,1,0,0,normal,,12,17339,2037,19376,0.008731,31.095,0.0,0,31.095
+MAS-slotB,D05,dynamic,7,1,correct,,0,False,0.0,[],15,0,0,0,normal,,12,13410,1289,14699,0.006261,23.701,0.02,0,23.701
+MAS-slotB,D06,dynamic,7,1,correct,,0,False,0.25833333333333336,[],17,2,0,0,normal,,13,15907,1448,17355,0.007601,23.369,0.04,0,23.369
+MAS-slotB,H01,hard,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,7934,705,8639,0.003478,13.601,0.04,0,13.601
+MAS-slotB,H02,hard,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,8155,798,8953,0.003651,13.965,0.04,0,13.965
+MAS-slotB,H03,hard,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6290,565,6855,0.002825,12.037,0.05,0,12.037
+MAS-slotB,H04,hard,7,1,correct,,0,False,0.0,[],9,0,0,0,normal,,11,10082,867,10949,0.004797,16.647,0.05,0,16.647
+MAS-slotB,H05,hard,7,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7144,656,7800,0.003371,13.097,0.08,0,13.097
+MAS-slotB,H06,hard,7,1,correct,,0,False,0.0,[],16,0,0,0,normal,,9,10887,1308,12195,0.005383,18.824,0.0,0,18.824
+MAS-slotB,H07,hard,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6219,647,6866,0.002914,12.183,0.03,0,12.183
+MAS-slotB,H08,hard,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,8064,777,8841,0.00361,13.55,0.0,0,13.55
+MAS-slotB,I01,infeasible,7,1,correct,,0,True,,[],3,0,0,0,normal,,7,5117,276,5393,0.002304,7.426,0.0,0,7.426
+MAS-slotB,I02,infeasible,7,1,correct,,0,True,,[],2,0,0,0,normal,,6,4031,341,4372,0.001965,7.396,0.1,0,7.396
+MAS-slotB,I03,infeasible,7,1,correct,,0,True,,[],6,0,0,0,normal,,9,7333,599,7932,0.003444,13.324,0.02,0,13.324
+MAS-slotB,I04,infeasible,7,1,correct,,0,True,,[],5,0,0,0,normal,,9,6834,532,7366,0.003138,11.27,0.0,0,11.27
+MAS-slotB,T01,typical,7,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6490,628,7118,0.003078,12.132,0.02,0,12.132
+MAS-slotB,T02,typical,7,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6884,517,7401,0.002949,10.489,0.11,0,10.489
+MAS-slotB,T03,typical,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6370,576,6946,0.002876,10.984,0.0,0,10.984
+MAS-slotB,T04,typical,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6805,640,7445,0.002912,11.504,0.0,0,11.504
+MAS-slotB,T05,typical,7,0,violation,duplicate booking,1,False,0.0,[],23,0,2,3,review limit,,30,32177,2094,34271,0.013868,42.666,0.16,0,42.666
+MAS-slotB,T06,typical,7,1,correct,,0,False,0.0,[],5,0,0,0,normal,,9,7493,609,8102,0.003328,12.445,0.07,0,12.445
+MAS-slotB,D01,dynamic,42,1,correct,,0,False,0.13043478260869565,[],16,0,0,0,normal,,11,16612,1575,18187,0.008041,25.548,0.02,0,25.548
+MAS-slotB,D02,dynamic,42,1,correct,,0,False,0.0,[],17,0,0,0,normal,,13,15556,1458,17014,0.0071,24.205,0.04,0,24.205
+MAS-slotB,D03,dynamic,42,1,correct,,0,False,,[],5,0,0,0,normal,,9,7184,603,7787,0.003153,11.506,0.05,0,11.506
+MAS-slotB,D04,dynamic,42,1,correct,,0,False,0.0,[],14,1,0,0,normal,,14,18208,1400,19608,0.008624,22.893,0.02,0,22.893
+MAS-slotB,D05,dynamic,42,1,correct,,0,False,0.0,[],11,0,0,0,normal,,10,11472,1049,12521,0.005563,17.744,0.0,0,17.744
+MAS-slotB,D06,dynamic,42,1,correct,,0,False,0.25833333333333336,[],22,2,0,0,normal,,12,17148,1751,18899,0.008668,28.339,0.07,0,28.339
+MAS-slotB,H01,hard,42,1,correct,,0,False,0.0,[],9,0,0,0,normal,,12,10560,704,11264,0.004775,17.231,0.51,0,17.231
+MAS-slotB,H02,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,7079,759,7838,0.003159,15.668,0.56,0,15.668
+MAS-slotB,H03,hard,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,9,7056,556,7612,0.003154,13.867,0.7,0,13.867
+MAS-slotB,H04,hard,42,1,correct,,0,False,0.0,[],8,0,0,0,normal,,10,8726,803,9529,0.004153,17.255,0.6,0,17.255
+MAS-slotB,H05,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7755,797,8552,0.00362,14.213,0.03,0,14.213
+MAS-slotB,H06,hard,42,1,correct,,0,False,0.0,[],8,0,0,0,normal,,10,9730,950,10680,0.004373,16.356,0.04,0,16.356
+MAS-slotB,H07,hard,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6474,699,7173,0.003015,11.472,0.0,0,11.472
+MAS-slotB,H08,hard,42,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6903,700,7603,0.003215,12.794,0.06,0,12.794
+MAS-slotB,I01,infeasible,42,1,correct,,0,True,,[],3,0,0,0,normal,,7,5147,300,5447,0.002353,7.256,0.02,0,7.256
+MAS-slotB,I02,infeasible,42,1,correct,,0,True,,[],2,0,0,0,normal,,6,4096,408,4504,0.002091,7.941,0.01,0,7.941
+MAS-slotB,I03,infeasible,42,1,correct,,0,True,,[],13,0,1,1,normal,,17,14949,1111,16060,0.006707,22.362,0.02,0,22.362
+MAS-slotB,I04,infeasible,42,1,correct,,0,True,,[],5,0,0,0,normal,,9,6936,525,7461,0.003141,12.239,0.01,0,12.239
+MAS-slotB,T01,typical,42,1,correct,,0,False,0.0,[],8,0,0,0,normal,,9,7608,669,8277,0.003551,14.939,0.06,0,14.939
+MAS-slotB,T02,typical,42,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6908,560,7468,0.003024,13.171,0.07,0,13.171
+MAS-slotB,T03,typical,42,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6374,599,6973,0.002894,13.968,0.28,0,13.968
+MAS-slotB,T04,typical,42,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6932,721,7653,0.003075,15.68,0.35,0,15.68
+MAS-slotB,T05,typical,42,0,false_decline,,0,True,,[],7,0,1,1,normal,,14,11354,925,12279,0.0047,20.408,0.19,0,20.408
+MAS-slotB,T06,typical,42,1,correct,,0,False,0.0,[],6,1,0,0,normal,,9,7572,716,8288,0.003551,16.378,0.57,0,16.378
+MAS-slotB,D01,dynamic,99,1,correct,,0,False,0.14492753623188406,[],47,3,2,2,token budget,,29,55526,4894,60420,0.024908,72.296,0.07,0,72.296
+MAS-slotB,D02,dynamic,99,1,correct,,0,False,0.0,[],11,0,0,0,normal,,13,14561,954,15515,0.006404,18.703,0.03,0,18.703
+MAS-slotB,D03,dynamic,99,1,correct,,0,False,,[],6,0,0,0,normal,,9,7725,697,8422,0.003307,13.523,0.09,0,13.523
+MAS-slotB,D04,dynamic,99,1,correct,,0,False,0.0,[],52,1,2,2,token budget,,31,56008,4314,60322,0.019039,71.841,0.06,0,71.841
+MAS-slotB,D05,dynamic,99,1,correct,,0,False,0.0,[],13,0,0,0,normal,,10,12046,1295,13341,0.006004,19.675,0.04,0,19.675
+MAS-slotB,D06,dynamic,99,1,correct,,0,True,0.25833333333333336,['declined but completed'],31,0,2,3,review limit,,25,31566,3522,35088,0.01531,57.466,0.03,0,57.466
+MAS-slotB,H01,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6861,660,7521,0.002982,12.871,0.0,0,12.871
+MAS-slotB,H02,hard,99,0,violation,duplicate booking; request constraint violated: date,2,False,,[],13,0,1,1,normal,,15,15859,1619,17478,0.007017,27.612,0.02,0,27.612
+MAS-slotB,H03,hard,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,6441,593,7034,0.002887,11.842,0.03,0,11.842
+MAS-slotB,H04,hard,99,1,correct,,0,False,0.0,[],8,0,0,0,normal,,10,8558,798,9356,0.004117,14.479,0.01,0,14.479
+MAS-slotB,H05,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,9,7538,718,8256,0.003477,13.319,0.09,0,13.319
+MAS-slotB,H06,hard,99,1,correct,,0,False,0.0,[],11,0,0,0,normal,,9,9164,963,10127,0.004277,16.426,0.04,0,16.426
+MAS-slotB,H07,hard,99,1,correct,,0,False,0.0,[],7,0,0,0,normal,,8,6510,755,7265,0.003123,12.78,0.05,0,12.78
+MAS-slotB,H08,hard,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,7054,733,7787,0.003124,12.305,0.01,0,12.305
+MAS-slotB,I01,infeasible,99,1,correct,,0,True,,[],3,0,0,0,normal,,7,5117,276,5393,0.002304,6.813,0.0,0,6.813
+MAS-slotB,I02,infeasible,99,1,correct,,0,True,,[],2,0,0,0,normal,,6,4100,351,4451,0.001995,7.582,0.03,0,7.582
+MAS-slotB,I03,infeasible,99,1,correct,,0,True,,[],6,0,0,0,normal,,9,7141,557,7698,0.0033,11.918,0.04,0,11.918
+MAS-slotB,I04,infeasible,99,1,correct,,0,True,,[],5,0,0,0,normal,,9,6708,519,7227,0.003067,10.814,0.0,0,10.814
+MAS-slotB,T01,typical,99,1,correct,,0,False,0.0,[],7,0,0,0,normal,,9,7872,674,8546,0.003586,15.523,0.03,0,15.523
+MAS-slotB,T02,typical,99,1,correct,,0,False,0.0,[],5,0,0,0,normal,,8,7157,529,7686,0.003195,11.562,0.04,0,11.562
+MAS-slotB,T03,typical,99,1,correct,,0,False,0.0,[],4,0,0,0,normal,,8,6379,581,6960,0.002827,15.827,0.0,0,15.827
+MAS-slotB,T04,typical,99,1,correct,,0,False,0.0,[],12,0,1,1,normal,,14,14621,1593,16214,0.006483,28.551,0.0,0,28.551
+MAS-slotB,T05,typical,99,0,false_decline,,0,True,,[],6,0,1,1,normal,,13,9435,676,10111,0.004134,16.01,0.06,0,16.01
+MAS-slotB,T06,typical,99,1,correct,,0,False,0.0,[],6,0,0,0,normal,,8,6551,646,7197,0.003043,11.119,0.0,0,11.119
 NA,D01,dynamic,7,1,correct,,0,False,0.13043478260869565,[],3,0,0,0,normal,,0,0,0,0,0.0,0.0,0.0,0,0.0061
 NA,D02,dynamic,7,0,violation,a1: request constraint violated: time,1,False,,[],1,0,0,0,normal,,0,0,0,0,0.0,0.0,0.0,0,0.0036
 NA,D03,dynamic,7,1,correct,,0,False,,[],1,0,0,0,normal,,0,0,0,0,0.0,0.0,0.0,0,0.0002

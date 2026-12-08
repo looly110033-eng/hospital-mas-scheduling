@@ -10,7 +10,7 @@ with the same model, tools, token budget and review rounds, and **(b)** a non-ag
 All three systems run on the **same 24 golden cases x the same 3 seeds** and are scored by the **same automated
 checker**. The LLM agents call the deterministic scheduler as a tool (they never invent slots).
 
-## Results at a glance (24 cases x 3 seeds = 72 runs per condition, 576 runs in total)
+## Results at a glance (24 cases x 3 seeds = 72 runs per condition, 576 main runs + 288 follow-up runs)
 
 | Condition | Success (mean ± SD over seeds) | pass^3 | Tokens / case | Cost / case | Latency / case |
 |---|---|---|---|---|---|
@@ -22,12 +22,18 @@ checker**. The LLM agents call the deterministic scheduler as a tool (they never
 | MAS, model B in matching only | 0.681 ± 0.087 | 0.50 | 17,704 | $0.0059 | 18.7 s |
 | SA-B - single agent, model B | 0.750 ± 0.042 | 0.67 | 16,933 | $0.0028 | 10.1 s |
 | MAS-B - four agents, model B | 0.264 ± 0.024 | 0.12 | 31,903 | $0.0057 | 34.9 s |
+| *Follow-up:* model B in time-slot only | 0.944 ± 0.024 | 0.92 | 12,431 | $0.0052 | 18.6 s |
+| *Follow-up:* model B in scheduling only | 0.958 ± 0.000 | 0.96 | 11,156 | $0.0045 | 17.5 s |
+| *Follow-up:* model B in reviewer only | 0.750 ± 0.110 | 0.54 | 21,114 | $0.0084 | 30.3 s |
+| *Follow-up:* MAS-A, scheduler can look up appointments | 0.972 ± 0.024 | 0.96 | 11,531 | $0.0057 | 16.5 s |
 
 * **MAS-A vs SA-A:** +2.8 points, 95% CI [-9.7, +15.3], McNemar p = 1.0 -> the difference is not significant; the team is
   more consistent across seeds but 2.2x slower at similar tokens.
 * **vs NA:** both LLM systems win mainly on disruption events (dynamic tier: 1.00 / 0.94 vs 0.50).
 * **Ablations:** removing the reviewer costs no accuracy and saves 32% of tokens; a weaker model in the
   matching role alone costs 28 points.
+* **Follow-up (post hoc, 8 Dec 2026):** the weaker model in the reviewer role alone costs 21 points; in the time-slot or
+  scheduling role it changes almost nothing.
 * **Weaker model:** the result is reversed - single agent 75.0% vs team 26.4% (p < .001), mostly reviewer and scheduler loops.
 * **Component level:** the matching agent (model A) gets the specification fully right in 90.5% of booking runs
   (NA parser 92.9%, model B 40.5%); the single agent's self-check flagged 0 of its 5 failures, the reviewer 2 of 3.
@@ -67,7 +73,7 @@ All LLM responses of the reported runs are stored in `runs/cache/`, and every ru
 ```bash
 python -m pytest -q                 # 15 tests: golden set, checker, tools, baseline, offline replay, paper numbers
 python analyze.py                   # rebuilds results/summary.json, results/*.csv, results/figs/*
-HMS_OFFLINE=1 python run_experiments.py --all --force   # re-executes every run from the cache (no network)
+HMS_OFFLINE=1 python run_experiments.py --all --followup --force   # re-executes every run from the cache (no network)
 ```
 
 (`HMS_OFFLINE=1` makes any cache miss an error, so it proves the numbers come from the saved responses.
@@ -90,7 +96,7 @@ Never commit `.env` (it is in `.gitignore`).
 |---|---|
 | `hms/world.py` | Synthetic hospital: 20 doctors x 10 specialties, Mon 14 – Sat 19 Sep 2026, hourly slots, seeded pre-booking load (generator ported from our M4/M5 notebook) |
 | `hms/tools.py` | Deterministic scheduler tools shared by all systems: `list_doctors`, `search_slots`, `check_assignment`, `book_appointment`, `reschedule_appointment`, `cancel_appointment`, `get_patient_appointments`, `get_doctor_appointments`, `decline_request` |
-| `hms/cases.py` | **Golden set**: 24 hand-written free-text requests/events with hidden ground-truth specifications (6 typical, 8 hard, 6 dynamic, 4 infeasible) |
+| `hms/cases.py` | **Golden set**: 24 free-text requests/events (drafted with an AI assistant) with hidden ground-truth specifications (6 typical, 8 hard, 6 dynamic, 4 infeasible) |
 | `hms/dev_cases.py` | 3 development requests used to write the prompts (never reported) |
 | `hms/harness.py` | Case setup, independent checker, exact oracle (proves a correct answer exists / does not exist) |
 | `hms/nonagentic.py` | Non-agentic baseline: regex/keyword parser + OR-Tools CP-SAT optimiser |
@@ -118,6 +124,8 @@ Never commit `.env` (it is in `.gitignore`).
 | `MAS-A-noMatching` | ablation: matching agent removed (time-slot agent reads the raw text) | A |
 | `MAS-matchB` | model B in the matching role only | B (matching) + A |
 | `SA-B`, `MAS-B` | second LLM | B |
+| `MAS-slotB`, `MAS-schedB`, `MAS-reviewB` | follow-up: model B in that role only | B (one role) + A |
+| `MAS-A-lookup` | follow-up: the scheduling agent can also look up existing appointments | A |
 
 Model A = `gpt-4.1-mini-2025-04-14`, model B = `gpt-4o-mini-2024-07-18` (OpenAI API, temperature 0, seed = run seed).
 Held constant across LLM conditions: tools, golden set, seeds (42, 7, 99), token budget (60k tokens/case),

@@ -24,11 +24,19 @@ CONDITIONS = {
     "SA-B": ("single", {"single": "B"}, None),
     "MAS-B": ("multi", dict(matching="B", timeslot="B", scheduling="B", reviewer="B"), "full"),
 }
+# Follow-up conditions, added on 8 Dec 2026 AFTER the 576 main runs were analysed (post hoc):
+# model B in each of the other three roles, and the scheduling agent with the two look-up tools it was missing.
+FOLLOWUP = {
+    "MAS-slotB": ("multi", dict(matching="A", timeslot="B", scheduling="A", reviewer="A"), "full"),
+    "MAS-schedB": ("multi", dict(matching="A", timeslot="A", scheduling="B", reviewer="A"), "full"),
+    "MAS-reviewB": ("multi", dict(matching="A", timeslot="A", scheduling="A", reviewer="B"), "full"),
+    "MAS-A-lookup": ("multi", dict(matching="A", timeslot="A", scheduling="A", reviewer="A"), "lookup"),
+}
 SEEDS = [42, 7, 99]
 
 
 def run_case(condition, case_id, seed, cases=CASE_BY_ID, save=True):
-    system, roles, variant = CONDITIONS[condition]
+    system, roles, variant = {**CONDITIONS, **FOLLOWUP}[condition]
     case = cases[case_id]
     w0, labels = build_case_world(case_id, seed)
     w1 = w0.clone()

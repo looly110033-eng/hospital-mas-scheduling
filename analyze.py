@@ -245,7 +245,7 @@ def component_eval(traces):
             s["all_ok"] += ok_sp and ok_d and ok_h
     review = {}
     for (cond, seed, cid), d in traces.items():
-        if cond not in ("SA-A", "SA-B", "MAS-A", "MAS-B", "MAS-matchB", "MAS-A-noMatching"):
+        if cond not in ("SA-A", "SA-B", "MAS-A", "MAS-B", "MAS-matchB", "MAS-A-noMatching", "MAS-reviewB"):
             continue
         vs = d["result"].get("verdicts") or []
         if not vs:
@@ -351,7 +351,9 @@ def main():
     summ = {c: s for c in df.condition.unique() if (s := per_condition(df, c))}
     tests = []
     for a, b in [("SA-A", "MAS-A"), ("NA", "MAS-A"), ("NA", "SA-A"), ("SA-B", "MAS-B"),
-                 ("MAS-A", "MAS-A-noReviewer"), ("MAS-A", "MAS-A-noMatching"), ("MAS-A", "MAS-matchB")]:
+                 ("MAS-A", "MAS-A-noReviewer"), ("MAS-A", "MAS-A-noMatching"), ("MAS-A", "MAS-matchB"),
+                 ("MAS-A", "MAS-slotB"), ("MAS-A", "MAS-schedB"), ("MAS-A", "MAS-reviewB"), ("MAS-A", "MAS-A-lookup"),
+                 ("MAS-reviewB", "MAS-matchB")]:
         if a in summ and b in summ:
             tests.append(paired(df, a, b, "success", "binary"))
             for m in ["n_violations", "tokens", "latency_s", "tool_calls"]:
@@ -365,7 +367,7 @@ def main():
         for t, p in zip(grp, adj):
             t["p_holm"] = float(p)
     conds = [c for c in ["NA", "SA-A", "MAS-A", "MAS-A-noReviewer", "MAS-A-noMatching", "SA-B", "MAS-B",
-                         "MAS-matchB"] if c in summ]
+                         "MAS-matchB", "MAS-slotB", "MAS-schedB", "MAS-reviewB", "MAS-A-lookup"] if c in summ]
     err, nfail = error_table(df, conds)
     prim, examples = primary_table(df, conds)
     comp = component_eval(traces)
