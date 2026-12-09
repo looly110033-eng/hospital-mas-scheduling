@@ -151,6 +151,6 @@ used to book real patients without human review. See the Responsible Use section
 
 | Member | Contribution |
 |---|---|
-| [Laila Almarhabi:] | [responsible for the system design, the scheduler tools, the single agent and the four-agent system, and the GitHub repository.] |
-| [Noof Alharbi:] | [responsible for the synthetic hospital, the golden set, the checker and the non-agentic baseline.] |
-| [Ghala Alharbi:] | [responsible for the experiments, the statistics, the error analysis and figures, and the related work. All authors are responsible for the report and the presentation.] |
+| Laila Almarhabi | responsible for the system design, the scheduler tools, the single agent and the four-agent system, and the GitHub repository. |
+| Noof Alharbi | responsible for the synthetic hospital, the golden set, the checker and the non-agentic baseline. |
+| Ghala Alharbi | responsible for the experiments, the statistics, the error analysis and figures, and the related work. All authors are responsible for the report and the presentation. |
